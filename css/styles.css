@@ -1881,3 +1881,40 @@ a.team-card:hover .team-card__name {
 @media (prefers-reduced-motion:reduce){
   .notice-carousel__viewport{scroll-behavior:auto;transition:none}
 }
+
+/* —— Privacy / legal page —— */
+.legal {
+  padding: 2.5rem 0 4rem;
+}
+.legal__body {
+  max-width: 42rem;
+  margin-inline: auto;
+}
+.legal__body h2 {
+  margin: 2rem 0 0.75rem;
+  font-family: var(--font-mincho);
+  font-weight: 800;
+  font-size: 1.15rem;
+  letter-spacing: 0.08em;
+  color: var(--c-accent);
+}
+.legal__body h2:first-child { margin-top: 0; }
+.legal__body p,
+.legal__body li {
+  margin: 0 0 0.9rem;
+  font-size: 0.98rem;
+  line-height: 1.95;
+  color: var(--c-ink);
+  text-wrap: pretty;
+  overflow-wrap: break-word;
+}
+.legal__body a {
+  color: var(--c-accent);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.legal__body a:hover { color: var(--c-accent-deep); }
+.legal__body ul {
+  margin: 0 0 0.9rem;
+  padding-left: 1.4rem;
+}
